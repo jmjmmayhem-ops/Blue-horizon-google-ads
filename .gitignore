@@ -1,0 +1,21 @@
+# Never commit credentials or secrets to this repo.
+# MCP/server credentials must live in Claude/connector settings, not in files.
+.env
+.env.*
+*.env
+secrets.*
+*secret*
+*credentials*
+*token*
+*.key
+*.pem
+client_secret*.json
+google-ads.yaml
+googleads.yaml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
